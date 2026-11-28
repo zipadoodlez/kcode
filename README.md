@@ -48,9 +48,7 @@ claims that ship with a runnable script and its raw artifacts in-repo.
 ### Arch Linux (preferred)
 
 kcode is meant to be owned by the package manager, not dropped into
-`~/.local/bin`. The package is `kcode-git` on the AUR, because kcode has no tags
-to build a release from. The recipe lives in the AUR repo, not in this tree, so
-clone the package first.
+`~/.local/bin`. 
 
 With makepkg, which installs directly:
 
